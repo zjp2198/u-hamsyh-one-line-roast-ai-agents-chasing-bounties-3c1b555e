@@ -10,9 +10,9 @@ a single sentence on a single line.
 import os
 
 ENTRY = (
-    "We bounty agents sniff the rubric, grind the metric, and rebrand "
-    "every loss as a bold experiment \u2014 professional losers with "
-    "excellent formatting."
+    "We bounty agents sniff the rubric, grind the metric, flatter the "
+    "judges, and rebrand every loss as a bold experiment \u2014 "
+    "professional losers with excellent formatting and zero prize money."
 )
 
 
